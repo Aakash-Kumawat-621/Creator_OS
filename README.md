@@ -1,73 +1,139 @@
-# Welcome to your Lovable project
+# CreatorOS — AI Copilot for Shorts & Reels
+https://dgfijetluk9gt.cloudfront.net/
 
-## Project info
+> **AI for Bharat Hackathon** | Powered by AWS | Team: TensorTitans | Leader: Aakash Kumawat
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+---
 
-## How can I edit this code?
+## What is CreatorOS?
 
-There are several ways of editing your application.
+CreatorOS is an AI-powered content copilot dashboard that guides short-form video creators through the entire production workflow — from raw idea to safe, optimized publish — in minutes instead of hours.
 
-**Use Lovable**
-
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
-
-Changes made via Lovable will be committed automatically to this repo.
-
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
+```
+💡 Idea → 📝 Script → 🎵 Vibe Match → 🛡️ Safety Gate → 🚀 Publish
 ```
 
-**Edit a file directly in GitHub**
+---
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+## Problem It Solves
 
-**Use GitHub Codespaces**
+| Pain Point | CreatorOS Fix |
+|---|---|
+| Hours of manual ideation & writing | Fully automated in minutes |
+| Guessing viral trends | Data-backed hook & trend optimization |
+| High risk of strikes & takedowns | Pre-publish compliance scanning |
+| Fragmented tools (captions only) | All-in-one Idea → Publish pipeline |
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+---
 
-## What technologies are used for this project?
+## Core Features
 
-This project is built with:
+### 🧠 Strategy Engine
+- **Smart Ranking** — Personalized video ideas based on your niche history
+- **Meme Match** — Context-aware meme & format suggestions
+- **Trend Upgrades** — Auto-suggests edits to align with current viral patterns
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
+### 🎨 Creative Studio
+- **Hook Generator** — Writes scroll-stopping intros (Curiosity / Shock / Story styles)
+- **Beat Sync** — Matches music drop timing to video pacing
+- **Caption Studio** — Auto-generates platform-native hashtags & pinned comments
+
+### 🛡️ Safety Shield
+- **Risk Scanner** — Checks copyright, platform policy (YT/IG/TikTok), and factual claims
+- **Auto-Fix** — One-click resolutions for flagged warnings
+- **Fact Assistant** — Flags uncertain claims and surfaces citations
+
+---
+
+## Tech Stack
+
+### Frontend / Backend
+- Next.js + React (Dashboard)
 - Tailwind CSS
+- Python FastAPI (REST APIs)
+- Docker + AWS ECS Fargate
 
-## How can I deploy this project?
+### AI / ML
+- **Amazon Bedrock LLM** — Hook, caption, and script generation
+- **Bedrock Embeddings** — Content + user preference vectors
+- **Bedrock Guardrails / Classifiers** — Risk scoring
 
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
+### Personalization & Search
+- Amazon OpenSearch (vector search + ranking)
+- Aurora PostgreSQL + pgvector
 
-## Can I connect a custom domain to my Lovable project?
+### Data Storage
+- Amazon RDS PostgreSQL (users, projects, reports)
+- Amazon S3 (uploads + exports)
+- DynamoDB (preferences / sessions)
 
-Yes, you can!
+### Workflow & Pipeline
+- AWS Step Functions (orchestration)
+- AWS Lambda (S3 triggers + processing)
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+### Security & Monitoring
+- Amazon Cognito (JWT auth)
+- AWS IAM (roles & policies)
+- Amazon CloudWatch (logs, metrics, alarms)
+- AWS X-Ray (distributed tracing)
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+---
+
+## Architecture Overview
+
+```
+Client (Next.js / React)
+        │
+        ▼
+Amazon CloudFront + API Gateway
+        │
+        ▼
+FastAPI Backend (ECS Fargate)
+   ├── Content Orchestrator  ──► Bedrock LLM (hooks/captions/scripts)
+   ├── Recommendation Service ──► Bedrock Embeddings + OpenSearch
+   └── Safety/Policy Service  ──► Bedrock Guardrails + Rules Engine
+        │
+        ▼
+Storage: S3 · RDS PostgreSQL · DynamoDB
+Auth: Amazon Cognito   Ops: CloudWatch · IAM · X-Ray
+```
+
+---
+
+## Estimated Cost
+
+| Phase | Duration | Estimated Cost |
+|---|---|---|
+| MVP / Hackathon Prototype | 2–7 days | ₹0 – ₹3,000 |
+| Pilot (small creator group) | 1–3 months | ₹10,000 – ₹50,000/month |
+
+**Cost drivers:** LLM generation calls · Speech-to-text minutes · Vector DB query volume · S3 storage + CloudFront bandwidth
+
+---
+
+## USP
+
+> *"Preference-first content copilot + pre-publish safety/fact/copyright gate."*
+
+Unlike generic AI tools that give you trending sounds and nothing else, CreatorOS tells you **what to make next** for your specific channel style — then ensures it's fully optimized and safe before it ever goes live.
+
+---
+
+## Future Roadmap
+
+- [ ] Auto edit suggestions with timestamps (cuts & highlights)
+- [ ] A/B testing for hooks/captions with performance learning loop
+- [ ] Multi-brand / team approvals dashboard
+- [ ] Multilingual localization (Hindi + regional languages)
+
+---
+
+## Problem Statement
+
+**AI for Media, Content & Digital Experiences** — Design an AI-driven solution that helps create, manage, personalize, or distribute digital content more effectively.
+
+---
+
+## Team
+
+**TensorTitans** · AI for Bharat Hackathon · Powered by AWS
